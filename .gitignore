@@ -1,0 +1,12 @@
+node_modules
+dist
+build
+.env
+.env.*
+coverage
+client/node_modules
+client/dist
+server/node_modules
+server/dist
+.DS_Store
+Thumbs.db
